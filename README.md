@@ -28,9 +28,9 @@
 	<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=Power%20BI&logoColor=white" />
 	<img src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=Tableau&logoColor=white" />
 <br>
-
 </details>
 </div>
+<!-- '''
 <br>
 <div align=center>
 <details>
@@ -44,6 +44,7 @@
 <div align=center>
 <details>
 <summary><h3><a href="https://github.com/Quietseong/programmers"> Programmers&Baekjoon solved<Click></h3></summary>
-<!-- <a href="https://solved.ac/jys135"><img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=jys135" alt="Solved.ac Profile"> -->
+<a href="https://solved.ac/jys135"><img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=jys135" alt="Solved.ac Profile"> -->
+
 </div>
 </details>
