@@ -7,8 +7,8 @@
 기간|경력|
 :---:|:---:|
 ***25.11 - now***|<img src="Images/ci-img1.png" alt="KBSI" width="34" height="15">**KBSI**, `Department of R&D Equipment Strategy, Applied AI Engineer`|
-***20.11 - 22.11***|<img src="Images/keris.png" alt="KERIS" width="30" height="15">**KERIS**, `AI·Big Data Section(Education Data Center), Researcher`|
 ***22.03 - 24.02***|<img src="Images/knu.jpg" alt="KNU" width="15" height="15">**KNU**, `MSDS(Master's in Data Science)`|
+***20.11 - 22.11***|<img src="Images/keris.png" alt="KERIS" width="30" height="15">**KERIS**, `AI·Big Data Section(Education Data Center), Researcher`|
 <br>
 
 
