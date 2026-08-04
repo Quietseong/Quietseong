@@ -22,11 +22,46 @@
 	<img src="https://img.shields.io/badge/scikit%20learn-F7931E?style=flat&logo=scikit%20learn&logoColor=white" />
 	<img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" />
 <br>
+<br>
+	<p>🤖 Machine Learning 🤖</p>
+	<img src="https://img.shields.io/badge/LightGBM-9ACD32?style=flat&logoColor=white" />
+	<img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat&logoColor=white" />
+	<img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat&logoColor=black" />
+	<img src="https://img.shields.io/badge/Optuna-1F5FA9?style=flat&logo=Optuna&logoColor=white" />
+	<img src="https://img.shields.io/badge/statsmodels-3F51B5?style=flat&logoColor=white" />
+<br>
+<br>
+	<p>🧠 Deep Learning & LLM 🧠</p>
+	<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=PyTorch&logoColor=white" />
+	<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" />
+	<img src="https://img.shields.io/badge/PEFT%20%7C%20LoRA-6A1B9A?style=flat&logoColor=white" />
+	<br>
+	<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=LangChain&logoColor=white" />
+	<img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=OpenAI&logoColor=white" />
+	<img src="https://img.shields.io/badge/RAG%20%7C%20Pinecone-000000?style=flat&logoColor=white" />
+<br>
+<br>
+	<p>⚙️ Backend & Infra ⚙️</p>
+	<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=FastAPI&logoColor=white" />
+	<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=Docker&logoColor=white" />
+	<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=Pytest&logoColor=white" />
+<br>
 <br>	
 	<p>🎨 Visualization Tools 🎨</p>
 	<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=Plotly&logoColor=white" />
 	<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=Power%20BI&logoColor=white" />
 	<img src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=Tableau&logoColor=white" />
+	<br>
+	<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=Streamlit&logoColor=white" />
+	<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logoColor=white" />
+	<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat&logoColor=white" />
+	<img src="https://img.shields.io/badge/QGIS-589632?style=flat&logo=QGIS&logoColor=white" />
+<br>
+<br>
+	<p>🛠 Tools 🛠</p>
+	<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=Jupyter&logoColor=white" />
+	<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=Google%20Colab&logoColor=white" />
+	<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=GitHub&logoColor=white" />
 <br>
 </details>
 </div>
