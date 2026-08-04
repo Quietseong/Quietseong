@@ -1,13 +1,13 @@
 <div align=center>
-                            <a href=”https://hits.seeyoufarm.com”><img src=”https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fgjbae1212%2Fhit-counter”/></a>                        
+<a href=”https://hits.seeyoufarm.com”><img src=”https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fgjbae1212%2Fhit-counter”/></a>                        
 </div>
 <div align=center>
 <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=1C3F70&text=Quietseong's%20Git&section=header&reversal=false&fontColor=ebbe41&fontAlign=50&textBg=false&rotate=-4&fontSize=65&desc=Play%20with%20data!&descSize=14&descAlignY=65&descAlign=49&" />
 
-기간|경력|
-:---:|:---:|
-***20.11 - 22.11***|<img src="Images/keris.png" alt="KERIS" width="30" height="15">**KERIS**, `AI·Big Data Section(Education Data Center), Researcher`|
-***22.03 - 24.02***|<img src="Images/knu.jpg" alt="KNU" width="15" height="15">**KNU**, `MSDS(Master's in Data Science)`|
+기간	경력
+20.11 - 22.11	<img src="Images/keris.png" alt="KERIS" width="30" height="15">KERIS, AI·Big Data Section(Education Data Center), Researcher
+22.03 - 24.02	<img src="Images/knu.jpg" alt="KNU" width="15" height="15">KNU, MSDS(Master's in Data Science)
+25.11 - now	<img src="https://www.kbsi.re.kr/resources/images/mps/sub/horizontal-logo1.png" alt="KBSI" width="34" height="15">KBSI, Department of R&D Equipment Strategy, Applied AI Engineer
 <br>
 
 
